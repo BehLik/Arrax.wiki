@@ -73,9 +73,6 @@ En el escenario de validación (venta de cerdo por encargo) aparecen problemas c
 | *Interacción manos libres*
 | Asistente de voz para consultar o registrar pedidos sin mirar la pantalla, con botón físico Bluetooth como activación primaria.
 
-| *Gestión del "Punto de Sangre"*
-| Registro de factores de merma por escurrimiento de líquidos y tiempo, para ajustar el peso vendible real frente al peso en canal.
-|===
 
 == Stack tecnológico
 
